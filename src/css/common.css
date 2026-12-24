@@ -18,6 +18,7 @@
     --footer-dim: #9fb6aa;
     --font-sans: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
     --font-serif: "Literata", Georgia, "Times New Roman", serif;
+    --font-brand: "Fraunces", Georgia, "Times New Roman", serif;
     --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo,
         monospace;
     --wrap: 1120px;
@@ -198,9 +199,9 @@ a {
     border-radius: 3px;
     background: var(--accent);
     color: #fff;
-    font-family: var(--font-sans);
-    font-size: 1.05rem;
-    font-weight: 700;
+    font-family: var(--font-brand);
+    font-size: 1.15rem;
+    font-weight: 900;
     line-height: 1;
 }
 

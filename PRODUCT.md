@@ -37,7 +37,7 @@ A wide-ranging, curiosity-driven personal blog that pairs field notes and essays
 
 - Existing name and identity: **Vikram's Blog**, authored by Vikram S. Negi.
 - Existing voice in site copy: first-person, informal, curious, and enthusiastic; addresses readers directly and invites exploration and contact.
-- Existing assets to preserve: profile photo (`src/assets/profile.jpeg`), logo (`src/assets/imgs/logo.jpg`), favicons and web manifest (`src/assets/icons/`), resume (`src/assets/resume.pdf`), and post images/thumbnails (`src/assets/imgs/`, `src/assets/thumbnails/`).
+- Existing assets to preserve: profile photo (`src/assets/profile.png`), logo (`src/assets/imgs/logo.jpg`), favicons and web manifest (`src/assets/icons/`), resume (`src/assets/resume.pdf`), and post images/thumbnails (`src/assets/imgs/`, `src/assets/thumbnails/`).
 - Content is MIT licensed; public reuse is part of the blog's stated terms.
 
 ## Evidence on Hand
