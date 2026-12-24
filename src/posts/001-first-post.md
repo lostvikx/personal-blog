@@ -3,7 +3,7 @@ title: "First Ever Blog Post"
 author: "Vikram S. Negi"
 date: 2025-03-11
 description: "The first ever blog post on this website."
-thumbnail: "c0b7099fa2677135.webp"
+thumbnail: "001-first-post.webp"
 tags: ["random", "internet"]
 ---
 

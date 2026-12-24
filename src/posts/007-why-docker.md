@@ -3,7 +3,7 @@ title: "Reasons for Containerizing Applications"
 author: "Vikram S. Negi"
 date: 2025-09-27
 description: "Learn the various reasons for using containers on home servers."
-thumbnail: "docker_thumb.png"
+thumbnail: "007-why-docker.webp"
 tags: ["dev", "info"]
 ---
 

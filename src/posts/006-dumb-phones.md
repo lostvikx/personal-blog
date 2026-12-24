@@ -3,7 +3,7 @@ title: "Why Dumb-phones are the Future"
 author: "Vikram S. Negi"
 date: 2025-06-16
 description: "Some insights why dumb-phones are making a comeback in the age of doomscrolling."
-thumbnail: "ffa48cddcb7d24b6.jpg"
+thumbnail: "006-dumb-phones.webp"
 tags: ["tech", "info"]
 ---
 

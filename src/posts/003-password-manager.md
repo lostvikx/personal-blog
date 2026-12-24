@@ -3,6 +3,7 @@ title: "Manage Passwords on Linux Locally"
 author: "Vikram S. Negi"
 date: 2025-04-15
 description: "A detailed guide on how to set up a local password store on a linux system."
+thumbnail: "003-password-manager.webp"
 tags: ["linux", "guide"]
 ---
 

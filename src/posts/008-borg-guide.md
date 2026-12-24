@@ -3,6 +3,7 @@ title: "How to Create Backups using Borg"
 author: "Vikram S. Negi"
 date: 2025-12-15
 description: "Learn how to use the borg CLI tool to take backups of your system."
+thumbnail: "008-borg-guide.webp"
 tags: ["linux", "guide"]
 ---
 
