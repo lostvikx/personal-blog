@@ -1,0 +1,110 @@
+/* Topics index and tag-page header. */
+
+.topic-index {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.topic-row {
+    border-top: 1px solid var(--line);
+}
+
+.topic-row:first-child {
+    border-top: 0;
+}
+
+.topic-row a {
+    display: grid;
+    grid-template-columns: 14px minmax(150px, 240px) minmax(0, 1fr) auto;
+    gap: 1rem clamp(1rem, 2.2vw, 2rem);
+    align-items: start;
+    padding-block: clamp(1.35rem, 2.6vw, 1.9rem);
+    text-decoration: none;
+}
+
+.topic-row__mark {
+    width: 12px;
+    height: 12px;
+    margin-top: 0.5rem;
+    border-radius: 2px;
+    background: var(--topic, var(--accent));
+}
+
+.topic-row__name {
+    font-family: var(--font-sans);
+    font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    line-height: 1.1;
+    transition: color 0.18s ease;
+}
+
+.topic-row a:hover .topic-row__name {
+    color: var(--topic, var(--accent));
+}
+
+.topic-row__desc {
+    color: var(--ink-soft);
+    font-size: 0.99rem;
+    line-height: 1.6;
+    text-wrap: pretty;
+}
+
+.topic-row__count {
+    padding-top: 0.35rem;
+    color: var(--muted);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* Tag page header */
+
+.topic-head {
+    position: relative;
+}
+
+.topic-head__bar {
+    display: block;
+    width: 3rem;
+    height: 5px;
+    margin-bottom: 1.35rem;
+    border-radius: 99px;
+    background: var(--topic, var(--accent));
+}
+
+.topic-head .page-lede {
+    max-width: 64ch;
+}
+
+.topic-head__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.65rem;
+    margin-top: 1.35rem;
+    color: var(--muted);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+.topic-head__meta .text-link {
+    font-size: 0.82rem;
+}
+
+/* Responsive */
+
+@media (max-width: 860px) {
+    .topic-row a {
+        grid-template-columns: 12px minmax(0, 1fr) auto;
+    }
+
+    .topic-row__desc {
+        grid-row: 2;
+        grid-column: 2 / -1;
+    }
+}
