@@ -1,89 +1,240 @@
+
+
+
+
+
+
 <!doctype html>
 <html lang="en">
     <head>
         <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reasons for Containerizing Applications - Vikram&apos;s Blog</title>
+
+
+
+
+
+  
+
+<title>Reasons for Containerizing Applications · Vikram’s Blog</title>
+
+<meta name="description" content="Learn the various reasons for using containers on home servers.">
+
+<meta name="author" content="Vikram S. Negi">
+<meta name="theme-color" content="#F3F5EF">
+<link rel="canonical" href="https://lostvikx.github.io/personal-blog/posts/007-why-docker/">
+<meta property="og:site_name" content="Vikram&#39;s Blog">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reasons for Containerizing Applications · Vikram’s Blog">
+
+<meta property="og:description" content="Learn the various reasons for using containers on home servers.">
+
+<meta property="og:url" content="https://lostvikx.github.io/personal-blog/posts/007-why-docker/">
+
+<meta property="og:image" content="https://lostvikx.github.io/personal-blog/assets/thumbnails/docker_thumb.png">
+
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/personal-blog/css/style.css">
 <link rel="apple-touch-icon" sizes="180x180" href="/personal-blog/assets/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/personal-blog/assets/icons/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/personal-blog/assets/icons/favicon-16x16.png">
 <link rel="manifest" href="/personal-blog/assets/icons/site.webmanifest">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-        <meta name="author" content="Vikram S. Negi">
-        <meta name="description" content="Learn the various reasons for using containers on home servers.">
-        <link href="/personal-blog/css/prism.css" rel="stylesheet">
+        <link rel="stylesheet" href="/personal-blog/css/prism.css">
     </head>
 
     <body>
-        <nav>
-    <ul>
-        <li>[ <a href="/personal-blog/">Home</a> ]</li>
-        <!--<li>[ <a href="/tag/posts/">Posts</a> ]</li>-->
-        <li>[ <a href="/personal-blog/posts/">Posts</a> ]</li>
-        <li>[ <a href="/personal-blog/about/">About</a> ]</li>
-        <!--<li>[ <a href="mailto:vikram.s.negi@proton.me">Email</a> ]</li>-->
-    </ul>
-</nav>
+        <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="/personal-blog/" aria-label="Vikram&#39;s Blog home">
+            <span class="brand-mark" aria-hidden="true">V</span>
+            <span class="brand-name">Vikram&rsquo;s Blog</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+            <a href="/personal-blog/">Home</a>
+            <a href="/personal-blog/posts/" class="is-active" aria-current="page">Writing</a>
+            <a href="/personal-blog/topics/">Topics</a>
+            <a href="/personal-blog/about/">About</a>
+        </nav>
+        <a class="header-resume" href="/personal-blog/assets/resume.pdf">R&eacute;sum&eacute;</a>
+    </div>
+</header>
 
 
-        <main>
-            <article>
-                <h1>Reasons for Containerizing Applications</h1>
+        <main id="main">
+            <article class="article">
+                <header class="article-header wrap">
+                    
+  
+  <ul class="tag-list" aria-label="Topics">
+    
+      <li>
+        <a class="tag-chip topic-dev" href="/personal-blog/tag/dev/">
+          <span class="topic-dot" aria-hidden="true"></span>Development
+        </a>
+      </li>
+    
+      <li>
+        <a class="tag-chip topic-info" href="/personal-blog/tag/info/">
+          <span class="topic-dot" aria-hidden="true"></span>Information
+        </a>
+      </li>
+    
+  </ul>
 
-                <p><em>By Vikram S. Negi on Sep 27, 2025</em></p>
+                    <h1 class="article-title">Reasons for Containerizing Applications</h1>
+                    
+                    <p class="article-lede">Learn the various reasons for using containers on home servers.</p>
+                    
+                    <div class="article-byline">
+                        <img class="byline-avatar" src="/personal-blog/img/zkDAqr1ycc-96.webp" alt="" sizes="44px" loading="eager" decoding="async" width="640" height="640" srcset="/personal-blog/img/zkDAqr1ycc-96.webp 96w, /personal-blog/img/zkDAqr1ycc-320.webp 320w, /personal-blog/img/zkDAqr1ycc-480.webp 480w, /personal-blog/img/zkDAqr1ycc-640.webp 640w">
+                        <div class="byline-text">
+                            <span class="byline-name">Vikram S. Negi</span>
+                            <span class="byline-meta">
+                                <time datetime="2025-09-27">Sep 27, 2025</time>
+                                <span aria-hidden="true">&middot;</span>
+                                <span>3 min read</span>
+                            </span>
+                        </div>
+                    </div>
+                </header>
 
                 
-                <div>
-                    <figure class="thumbnail-img">
-                        <picture><source type="image/webp" srcset="/personal-blog/img/N680z6DEgs-1280.webp 1280w"><img loading="lazy" decoding="async" src="/personal-blog/img/N680z6DEgs-1280.gif" alt="Blog post thumbnail." width="1280" height="720"></picture>
+                <div class="wrap">
+                    <figure class="article-hero">
+                        <img src="/personal-blog/img/N680z6DEgs-96.webp" alt="" sizes="(max-width: 760px) calc(100vw - 2.5rem), 1080px" loading="eager" fetchpriority="high" decoding="async" width="1280" height="720" srcset="/personal-blog/img/N680z6DEgs-96.webp 96w, /personal-blog/img/N680z6DEgs-320.webp 320w, /personal-blog/img/N680z6DEgs-480.webp 480w, /personal-blog/img/N680z6DEgs-640.webp 640w, /personal-blog/img/N680z6DEgs-768.webp 768w, /personal-blog/img/N680z6DEgs-960.webp 960w, /personal-blog/img/N680z6DEgs-1280.webp 1280w">
                     </figure>
-                    <hr>
                 </div>
                 
 
-                <div class="content"><p>Containerization is a process of depolying an application to a machine that is exposed to users via the internet (using ssh). It is a highly recommended practice for running serives on a server. While it is not <a href="https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/">necessary</a> to use Docker (tool to achieve containerization) on a server, as we can directly run the service on the base system - there are various advantages to do so.</p>
+                <div class="article-body wrap">
+                    <div class="article-layout article-layout--with-aside">
+                        
+                        <aside class="article-aside" aria-label="Table of contents">
+                            <p class="aside-label">In this note</p>
+                            <ul class="toc">
+    <li><a href="#isolation">Isolation</a></li>
+    <li><a href="#portability">Portability</a></li>
+    <li><a href="#reproducibility">Reproducibility</a></li>
+    <li><a href="#simplified-management">Simplified Management</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#easy-updates-and-rollbacks">Easy Updates and Rollbacks</a></li>
+    <li><a href="#running-services-directly">Running Services Directly</a></li>
+    <li><a href="#conclusion">Conclusion</a></li>
+  </ul>
+                        </aside>
+                        
+                        <div class="prose"><p>Containerization is a process of depolying an application to a machine that is exposed to users via the internet (using ssh). It is a highly recommended practice for running serives on a server. While it is not <a href="https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/">necessary</a> to use Docker (tool to achieve containerization) on a server, as we can directly run the service on the base system - there are various advantages to do so.</p>
 <p>Here are some reasons for performing containerization:</p>
-<h2>Isolation</h2>
+<h2 id="isolation">Isolation</h2>
 <p>Each service (e.g., Jellyfin, Minecraft Server, Home Assistant) runs in its own isolated container. This means they have their own set of dependencies and configurations, separate from each other and from the host system. This prevents dependency conflicts between services. If one service requires a specific version of a library that conflicts with another service, containers solve this. It also keeps your base system clean.</p>
-<h2>Portability</h2>
+<h2 id="portability">Portability</h2>
 <p>A Docker container bundles everything a service needs to run in a single package. This makes it easy to move a service from one machine to another (from an old server to a new one) with minimal setup configuration and installation. This simplifies migration and disaster recovery. You can recreate your entire server setup on new hardware much faster.</p>
-<h2>Reproducibility</h2>
+<h2 id="reproducibility">Reproducibility</h2>
 <p>Dockerfiles (the blueprints for Docker images) allow you to define exactly how your service is built and configured. This ensures that you can always recreate the exact same environment on every build run. This provides consistency across deployments and easy rollback if something goes wrong.</p>
-<h2>Simplified Management</h2>
+<h2 id="simplified-management">Simplified Management</h2>
 <p>Docker provides a unified interface for starting, stopping, restarting, and updating services. Tools like Docker Compose allow you to define multi-service applications in a single file, making management even easier. This streamlined administration means that you do not have to learn the specific commands for each individual service's daemon. It is almost like running a build script to have the service online.</p>
-<h2>Security</h2>
+<h2 id="security">Security</h2>
 <p>Containers offer a layer of security by default as the application and its dependencies are isolate from the base system. Even if a service within a container is compromised, the attacker is generally confined to that container and has limited access to the underlying host system. This reduces the attack surface of your server and limits the scale of the attack.</p>
-<h2>Easy Updates and Rollbacks</h2>
+<h2 id="easy-updates-and-rollbacks">Easy Updates and Rollbacks</h2>
 <p>Updating a Dockerized service usually just involves pulling a new image and restarting the container. If an update breaks something, you can easily roll back to a previous working image. This achieves lesser downtime and lesser risk when performing updates.</p>
-<h2>Running Services Directly</h2>
+<h2 id="running-services-directly">Running Services Directly</h2>
 <p>Here are a few reasons you would deploy a service directly on the base system without any containerization:</p>
 <ul>
 <li>Simplicity for a simple service: If you're running just one or two very simple services that have minimal dependencies (e.g., just a basic web server serving static files), and you're comfortable with direct package management.</li>
 <li>Learning experience: For someone new to Linux, setting up a service directly can be a good way to understand how services are installed and configured at a deeper level.</li>
 <li>Resource constraints: In extremely low-resource environments (Raspberry Pi with limited RAM), the overhead of Docker might be a significant factor.</li>
 </ul>
-<h2>Conclusion</h2>
+<h2 id="conclusion">Conclusion</h2>
 <p>While running services directly on the base system is technically easier, the benefits of containerization with Docker (isolation, portability, and security) far outweigh the initial learning curve, especially for a home server that will likely run multiple services over time.</p>
 </div>
+                    </div>
 
-                
-                <p>
-                    <strong>Tags:</strong>
+                    <footer class="article-footer">
+                        <div class="article-footer__tags">
+                            <span class="footer-label">Filed under</span>
+                            
+  
+  <ul class="tag-list" aria-label="Topics">
+    
+      <li>
+        <a class="tag-chip topic-dev" href="/personal-blog/tag/dev/">
+          <span class="topic-dot" aria-hidden="true"></span>Development
+        </a>
+      </li>
+    
+      <li>
+        <a class="tag-chip topic-info" href="/personal-blog/tag/info/">
+          <span class="topic-dot" aria-hidden="true"></span>Information
+        </a>
+      </li>
+    
+  </ul>
+
+                        </div>
+                        <a class="text-link" href="/personal-blog/posts/">All writing</a>
+                    </footer>
+
                     
-                    <a href="/personal-blog/tag/dev/">#dev</a>
+                    <nav class="post-nav" aria-label="More notes">
+                        
+                        <a class="post-nav__item" href="/personal-blog/posts/008-borg-guide/">
+                            <span class="post-nav__label">Newer note</span>
+                            <strong>How to Create Backups using Borg</strong>
+                        </a>
+                        
+                        
+                        <a class="post-nav__item" href="/personal-blog/posts/006-dumb-phones/">
+                            <span class="post-nav__label">Older note</span>
+                            <strong>Why Dumb-phones are the Future</strong>
+                        </a>
+                        
+                    </nav>
                     
-                    <a href="/personal-blog/tag/info/">#info</a>
-                    
-                </p>
-                
+                </div>
             </article>
         </main>
 
-        <footer>
-    <hr>
-    <p>Powered by GitHub Pages &#38; Eleventy.</p>
+        <footer class="site-footer">
+    <div class="wrap footer-grid">
+        <div class="footer-brand">
+            <a class="brand brand--footer" href="/personal-blog/" aria-label="Vikram&#39;s Blog home">
+                <span class="brand-mark" aria-hidden="true">V</span>
+                <span class="brand-name">Vikram&rsquo;s Blog</span>
+            </a>
+            <p>Field notes on AI, Linux, and the internet, written by Vikram S. Negi.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+            <p class="footer-heading">Explore</p>
+            <ul>
+                <li><a href="/personal-blog/">Home</a></li>
+                <li><a href="/personal-blog/posts/">Writing</a></li>
+                <li><a href="/personal-blog/topics/">Topics</a></li>
+                <li><a href="/personal-blog/about/">About</a></li>
+            </ul>
+        </nav>
+        <div class="footer-col">
+            <p class="footer-heading">Elsewhere</p>
+            <ul>
+                <li><a href="mailto:vikram.s.negi@proton.me">Email</a></li>
+                <li>
+                    <a href="https://github.com/lostvikx/" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)">GitHub</a>
+                </li>
+                <li>
+                    <a href="https://x.com/lostvikx" target="_blank" rel="noopener" aria-label="X (opens in a new tab)">X</a>
+                </li>
+                <li><a href="/personal-blog/assets/resume.pdf">R&eacute;sum&eacute; (PDF)</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="wrap footer-base">
+        <p>&copy; 2026 Vikram S. Negi. Content available under the MIT License.</p>
+        <p>Built with Eleventy and hosted on GitHub Pages.</p>
+    </div>
 </footer>
 
         <script src="/personal-blog/js/prism.js"></script>
