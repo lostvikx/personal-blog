@@ -1,0 +1,117 @@
+/* Writing and tag archives. */
+
+.archive-item {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr) 220px;
+    gap: 1rem clamp(1.25rem, 2.5vw, 2.25rem);
+    align-items: start;
+    padding-block: clamp(1.5rem, 2.8vw, 2.15rem);
+    border-top: 1px solid var(--line);
+}
+
+.archive-item:first-child {
+    border-top: 0;
+}
+
+.archive-date {
+    display: grid;
+    gap: 0.3rem;
+    padding-top: 0.35rem;
+    color: var(--muted);
+    font-family: var(--font-sans);
+    font-size: 0.79rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.archive-date time {
+    color: var(--ink-soft);
+}
+
+.archive-title {
+    font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    line-height: 1.16;
+    text-wrap: balance;
+}
+
+.archive-title a {
+    text-decoration: none;
+    transition: color 0.18s ease;
+}
+
+.archive-title a:hover {
+    color: var(--accent);
+}
+
+.archive-desc {
+    max-width: 58ch;
+    margin-top: 0.55rem;
+    color: var(--ink-soft);
+    font-size: 1rem;
+    line-height: 1.6;
+    text-wrap: pretty;
+}
+
+.archive-body .tag-list {
+    margin-top: 1rem;
+}
+
+.archive-cover {
+    display: block;
+    align-self: start;
+    text-decoration: none;
+}
+
+.archive-item:hover .post-cover--image img {
+    transform: scale(1.025);
+}
+
+/* Responsive */
+
+@media (max-width: 1020px) {
+    .archive-item {
+        grid-template-columns: 120px minmax(0, 1fr) 180px;
+    }
+}
+
+@media (max-width: 720px) {
+    .archive-item {
+        grid-template-columns: minmax(0, 1fr) 140px;
+        grid-template-areas:
+            "date cover"
+            "body cover";
+        gap: 0.35rem 1.25rem;
+    }
+
+    .archive-date {
+        grid-area: date;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.65rem;
+        padding-top: 0;
+    }
+
+    .archive-body {
+        grid-area: body;
+    }
+
+    .archive-cover {
+        grid-area: cover;
+    }
+}
+
+@media (max-width: 560px) {
+    .archive-item {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "date"
+            "body";
+    }
+
+    .archive-cover {
+        display: none;
+    }
+}

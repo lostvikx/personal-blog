@@ -70,6 +70,7 @@
     gap: 0.4rem;
     color: var(--muted);
     font-size: 0.82rem;
+    font-variant-numeric: tabular-nums;
     font-weight: 500;
 }
 
@@ -388,59 +389,6 @@
     background: #365448;
 }
 
-/* Prism tokens, tuned for the dark pine code surface. */
-
-.prose .token.comment,
-.prose .token.prolog,
-.prose .token.doctype,
-.prose .token.cdata {
-    color: #8fa89d;
-}
-
-.prose .token.punctuation {
-    color: #d8e3dc;
-}
-
-.prose .token.tag,
-.prose .token.deleted,
-.prose .token.attr-name,
-.prose .token.property {
-    color: #f2a48e;
-}
-
-.prose .token.function,
-.prose .token.class-name,
-.prose .token.constant,
-.prose .token.symbol,
-.prose .token.boolean,
-.prose .token.number {
-    color: #f4c77c;
-}
-
-.prose .token.function-name,
-.prose .token.keyword,
-.prose .token.atrule,
-.prose .token.selector,
-.prose .token.important,
-.prose .token.builtin {
-    color: #a7bdff;
-}
-
-.prose .token.string,
-.prose .token.char,
-.prose .token.attr-value,
-.prose .token.regex,
-.prose .token.variable,
-.prose .token.inserted {
-    color: #b5e2a4;
-}
-
-.prose .token.operator,
-.prose .token.entity,
-.prose .token.url {
-    color: #8fd9d2;
-}
-
 /* Article footer and adjacent notes */
 
 .article-footer {
@@ -515,6 +463,10 @@
 .post-nav__item--next {
     grid-column: 2;
     text-align: right;
+}
+
+.post-nav__item--solo {
+    grid-column: 1 / -1;
 }
 
 @media (max-width: 900px) {
