@@ -2,9 +2,10 @@
   {% set sortedTags = tags | sortAlphabetically %}
   <ul class="tag-list" aria-label="Topics">
     {% for tag in sortedTags %}
+      {% set topic = collections.topics | topicByTag(tag) %}
       <li>
-        <a class="tag-chip topic-{{ tag }}" href="/tag/{{ tag | slugify }}/">
-          <span class="topic-dot" aria-hidden="true"></span>{{ tagDescriptions[tag].chip if tagDescriptions[tag] else tag }}
+        <a class="tag-chip topic-{{ topic.tag }}" href="{{ topic.url }}">
+          <span class="topic-dot" aria-hidden="true"></span>{{ topic.chip }}
         </a>
       </li>
     {% endfor %}
@@ -13,7 +14,7 @@
 
 {% macro postCover(post, modifier="") %}
   {% set primary = post.data.tags | primaryTag %}
-  {% set topic = tagDescriptions[primary] %}
+  {% set topic = collections.topics | topicByTag(primary) %}
   {% if post.data.thumbnail %}
     <figure class="post-cover post-cover--image {{ modifier }}">
       <img
@@ -25,9 +26,9 @@
       />
     </figure>
   {% else %}
-    <div class="post-cover post-cover--generated topic-{{ primary }} {{ modifier }}" aria-hidden="true">
+    <div class="post-cover post-cover--generated topic-{{ topic.tag }} {{ modifier }}" aria-hidden="true">
       <span class="post-cover__brand">Vikram&rsquo;s Blog</span>
-      <span class="post-cover__topic">{{ topic.name if topic else primary }}</span>
+      <span class="post-cover__topic">{{ topic.name }}</span>
     </div>
   {% endif %}
 {% endmacro %}

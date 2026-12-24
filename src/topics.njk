@@ -3,7 +3,6 @@ title: Topics
 description: "Browse every topic on Vikram's Blog, from AI and Linux to internet culture and practical guides."
 section: topics
 ---
-{% import "macros.njk" as ui %}
 <!doctype html>
 <html lang="en">
     <head>
@@ -18,24 +17,24 @@ section: topics
                 <header class="page-head">
                     <h1>Topics</h1>
                     <p class="page-lede">
-                        {{ collections.tagList | length }} threads I keep
+                        {{ collections.topics | length }} threads I keep
                         following. Pick one and start reading.
                     </p>
                 </header>
 
                 <ul class="topic-index">
-                    {% for tag in collections.tagList %}
-                    <li class="topic-row topic-{{ tag }}">
-                        <a href="/tag/{{ tag | slugify }}/">
+                    {% for topic in collections.topics %}
+                    <li class="topic-row topic-{{ topic.tag }}">
+                        <a href="{{ topic.url }}">
                             <span class="topic-row__mark" aria-hidden="true"></span>
                             <span class="topic-row__name"
-                                >{{ tagDescriptions[tag].name }}</span
+                                >{{ topic.name }}</span
                             >
                             <span class="topic-row__desc"
-                                >{{ tagDescriptions[tag].long }}</span
+                                >{{ topic.long }}</span
                             >
                             <span class="topic-row__count"
-                                >{{ collections[tag] | length }} notes</span
+                                >{{ topic.count }} notes</span
                             >
                         </a>
                     </li>

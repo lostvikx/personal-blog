@@ -1,29 +1,25 @@
 ---
 pagination:
-  data: collections.tagList
+  data: collections.topics
   size: 1
-  alias: tag
-permalink: "/tag/{{ tag | slugify }}/"
+  alias: topic
+permalink: "/tag/{{ topic.slug }}/"
 eleventyExcludeFromCollections: true
 layout: tag.njk
 title: Topics
 section: topics
 ---
 {% import "macros.njk" as ui with context %}
-{% set topic = tagDescriptions[tag] %}
-{% set posts = collections[tag] | sortByDateDesc %}
-<header class="page-head topic-head topic-{{ tag }}">
+<header class="page-head topic-head topic-{{ topic.tag }}">
     <span class="topic-head__bar" aria-hidden="true"></span>
-    <h1>{{ topic.name if topic else tag }}</h1>
-    <p class="page-lede">
-        {{ topic.long if topic else "Notes filed under this topic." }}
-    </p>
+    <h1>{{ topic.name }}</h1>
+    <p class="page-lede">{{ topic.long }}</p>
     <p class="topic-head__meta">
         <span class="topic-dot" aria-hidden="true"></span>
-        <span>{{ posts | length }} notes</span>
+        <span>{{ topic.count }} notes</span>
         <span aria-hidden="true">&middot;</span>
         <a class="text-link" href="/topics/">All topics</a>
     </p>
 </header>
 
-{{ ui.archiveList(posts) }}
+{{ ui.archiveList(topic.posts) }}

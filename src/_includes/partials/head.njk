@@ -2,9 +2,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 {% set pageTitle = title or "Vikram's Blog" %}
 {% set pageDescription = description or "" %}
-{% if tag and tagDescriptions and tagDescriptions[tag] %}
-  {% set pageTitle = tagDescriptions[tag].name %}
-  {% set pageDescription = tagDescriptions[tag].long %}
+{% if topic %}
+  {% set pageTitle = topic.name %}
+  {% set pageDescription = topic.long %}
 {% endif %}
 {% set fullTitle = pageTitle %}
 {% if page.url != "/" %}
