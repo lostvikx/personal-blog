@@ -1,4 +1,6 @@
 {
   "layout": "post.njk",
-  "tags": "posts"
+  "tags": "posts",
+  "section": "writing",
+  "ogType": "article"
 }

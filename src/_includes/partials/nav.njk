@@ -1,0 +1,16 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="{{ site.name }} home">
+            <span class="brand-mark" aria-hidden="true">V</span>
+            <span class="brand-name">Vikram&rsquo;s Blog</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+            <a href="/"{% if section == "home" %} class="is-active" aria-current="page"{% endif %}>Home</a>
+            <a href="/posts/"{% if section == "writing" %} class="is-active" aria-current="page"{% endif %}>Writing</a>
+            <a href="/topics/"{% if section == "topics" %} class="is-active" aria-current="page"{% endif %}>Topics</a>
+            <a href="/about/"{% if section == "about" %} class="is-active" aria-current="page"{% endif %}>About</a>
+        </nav>
+        <a class="header-resume" href="{{ site.resume }}">R&eacute;sum&eacute;</a>
+    </div>
+</header>

@@ -1,0 +1,33 @@
+---
+title: Writing
+description: "Field notes, explainers, and practical guides from Vikram's notebook, newest first."
+section: writing
+---
+{% import "macros.njk" as ui with context %}
+<!doctype html>
+<html lang="en">
+    <head>
+        {% include "partials/head.njk" %}
+    </head>
+
+    <body>
+        {% include "partials/nav.njk" %}
+
+        <main id="main" class="page">
+            <div class="wrap">
+                <header class="page-head">
+                    <h1>Writing</h1>
+                    <p class="page-lede">
+                        {{ collections.postsByDate | length }} notes on AI, Linux,
+                        the internet, and the things in between &mdash; newest
+                        first.
+                    </p>
+                </header>
+
+                {{ ui.archiveList(collections.postsByDate) }}
+            </div>
+        </main>
+
+        {% include "partials/footer.njk" %}
+    </body>
+</html>

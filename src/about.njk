@@ -1,0 +1,144 @@
+---
+title: About
+description: "About Vikram S. Negi: data science student, programmer, Linux tinkerer, and author of Vikram's Blog."
+section: about
+---
+<!doctype html>
+<html lang="en">
+    <head>
+        {% include "partials/head.njk" %}
+    </head>
+
+    <body>
+        {% include "partials/nav.njk" %}
+
+        <main id="main" class="page">
+            <div class="wrap">
+                <header class="page-head">
+                    <h1>About</h1>
+                    <p class="page-lede">
+                        I&rsquo;m Vikram &mdash; a data science student with a
+                        soft spot for programming, Linux, and learning something
+                        new most days.
+                    </p>
+                </header>
+
+                <div class="about-grid">
+                    <aside class="about-aside">
+                        <figure class="portrait-figure">
+                            <div class="portrait-frame">
+                                <img
+                                    class="portrait"
+                                    src="/assets/profile.jpeg"
+                                    alt="Vikram S. Negi"
+                                    sizes="(max-width: 560px) calc(100vw - 2.5rem), 300px"
+                                    loading="eager"
+                                    fetchpriority="high"
+                                />
+                            </div>
+                            <figcaption>
+                                <span class="profile-name">Vikram S. Negi</span>
+                                <span class="profile-role"
+                                    >Writer of these notes, data science student,
+                                    and Linux tinkerer.</span
+                                >
+                            </figcaption>
+                        </figure>
+                    </aside>
+
+                    <div class="about-body">
+                        <section class="about-section">
+                            <h2>Hello, fellow internet user.</h2>
+                            <p>
+                                I&rsquo;m just a guy with an interest in
+                                programming and data analytics. I try to learn
+                                new things on a daily basis, and this blog is
+                                where I write them down &mdash; partly to share
+                                what I find useful, partly to understand it
+                                better myself.
+                            </p>
+                            <p>
+                                You&rsquo;ll find field notes and practical
+                                guides here on Linux, AI, privacy, internet
+                                culture, everyday tech, and software development.
+                                The subjects wander, but the thread is always
+                                curiosity.
+                            </p>
+                        </section>
+
+                        <section class="about-section">
+                            <h2>Currently</h2>
+                            <div class="now-note">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <p>
+                                    I&rsquo;m currently building something cool
+                                    and completing my degree in data science.
+                                </p>
+                            </div>
+                        </section>
+
+                        <section class="about-section about-columns">
+                            <div>
+                                <h2>In my free time</h2>
+                                <ul class="plain-list">
+                                    <li>Hacking my Linux systems</li>
+                                    <li>Playing retro video games</li>
+                                    <li>Watching anime and reading novels</li>
+                                    <li>Learning new stuff</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h2>Elsewhere</h2>
+                                <ul class="link-list">
+                                    <li>
+                                        <span>Email</span>
+                                        <a href="mailto:{{ site.email }}"
+                                            >{{ site.email }}</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <span>GitHub</span>
+                                        <a
+                                            href="{{ site.github }}"
+                                            target="_blank"
+                                            rel="noopener"
+                                            aria-label="GitHub: @lostvikx (opens in a new tab)"
+                                            >@lostvikx</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <span>X</span>
+                                        <a
+                                            href="{{ site.x }}"
+                                            target="_blank"
+                                            rel="noopener"
+                                            aria-label="X: @lostvikx (opens in a new tab)"
+                                            >@lostvikx</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <span>R&eacute;sum&eacute;</span>
+                                        <a href="{{ site.resume }}">View PDF</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <div class="about-cta">
+                            <p>
+                                Want the formal version? My r&eacute;sum&eacute;
+                                covers my competencies and previous work
+                                experience.
+                            </p>
+                            <a class="button button--primary" href="{{ site.resume }}"
+                                >View r&eacute;sum&eacute; (PDF)</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        {% include "partials/footer.njk" %}
+    </body>
+</html>

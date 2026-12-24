@@ -1,0 +1,49 @@
+---
+title: Topics
+description: "Browse every topic on Vikram's Blog, from AI and Linux to internet culture and practical guides."
+section: topics
+---
+{% import "macros.njk" as ui %}
+<!doctype html>
+<html lang="en">
+    <head>
+        {% include "partials/head.njk" %}
+    </head>
+
+    <body>
+        {% include "partials/nav.njk" %}
+
+        <main id="main" class="page">
+            <div class="wrap">
+                <header class="page-head">
+                    <h1>Topics</h1>
+                    <p class="page-lede">
+                        {{ collections.tagList | length }} threads I keep
+                        following. Pick one and start reading.
+                    </p>
+                </header>
+
+                <ul class="topic-index">
+                    {% for tag in collections.tagList %}
+                    <li class="topic-row topic-{{ tag }}">
+                        <a href="/tag/{{ tag | slugify }}/">
+                            <span class="topic-row__mark" aria-hidden="true"></span>
+                            <span class="topic-row__name"
+                                >{{ tagDescriptions[tag].name }}</span
+                            >
+                            <span class="topic-row__desc"
+                                >{{ tagDescriptions[tag].long }}</span
+                            >
+                            <span class="topic-row__count"
+                                >{{ collections[tag] | length }} notes</span
+                            >
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </main>
+
+        {% include "partials/footer.njk" %}
+    </body>
+</html>

@@ -1,0 +1,55 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{% set pageTitle = title or "Vikram's Blog" %}
+{% set pageDescription = description or "" %}
+{% if tag and tagDescriptions and tagDescriptions[tag] %}
+  {% set pageTitle = tagDescriptions[tag].name %}
+  {% set pageDescription = tagDescriptions[tag].long %}
+{% endif %}
+{% set fullTitle = pageTitle %}
+{% if page.url != "/" %}
+  {% set fullTitle = pageTitle ~ " · Vikram’s Blog" %}
+{% endif %}
+<title>{{ fullTitle }}</title>
+{% if pageDescription %}
+<meta name="description" content="{{ pageDescription }}" />
+{% endif %}
+<meta name="author" content="{{ site.author }}" />
+<meta name="theme-color" content="#F3F5EF" />
+<link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+<meta property="og:site_name" content="{{ site.name }}" />
+<meta property="og:type" content="{{ ogType or 'website' }}" />
+<meta property="og:title" content="{{ fullTitle }}" />
+{% if pageDescription %}
+<meta property="og:description" content="{{ pageDescription }}" />
+{% endif %}
+<meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+{% if thumbnail %}
+<meta property="og:image" content="{{ site.url }}/assets/thumbnails/{{ thumbnail }}" />
+{% endif %}
+<meta name="twitter:card" content="summary" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+    href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+/>
+<link rel="stylesheet" href="/css/style.css" />
+<link
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="/assets/icons/apple-touch-icon.png"
+/>
+<link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="/assets/icons/favicon-32x32.png"
+/>
+<link
+    rel="icon"
+    type="image/png"
+    sizes="16x16"
+    href="/assets/icons/favicon-16x16.png"
+/>
+<link rel="manifest" href="/assets/icons/site.webmanifest" />
